@@ -3,4 +3,4 @@ Matric Number: 23CG034142
 Learning Algorithm Used: Logistic Regression
 Model Persistence Method: Pickle
 Github repo: https://github.com/Dre-coder/Titanic_Osho_ayomide
-Hosted link:
+Hosted link:https://titanic-osho-ayomide.vercel.app/
